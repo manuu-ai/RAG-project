@@ -1,0 +1,29 @@
+[33mcommit d7ef46807d741431e780438525dffed14fdb121e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Manoj <tmanojhonnali@gmail.com>
+Date:   Mon Dec 28 19:54:21 2026 +0530
+
+    added the chunking method for diagrams in any .file_types
+
+ typesence.ipynb | 41 [32m+++++++++++++++++++++++++++++[m[31m------------[m
+ 1 file changed, 29 insertions(+), 12 deletions(-)
+
+[33mcommit 11507ac995e2c13ea34166c9dab27ac83b5ef9b6[m
+Author: Manoj <tmanojhonnali@gmail.com>
+Date:   Mon Dec 28 19:45:03 2026 +0530
+
+    added the chunking method for diagrams in any .file_types
+
+ book.jsonl                                                                   | 9979 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ data/vector_store/0bf1a58e-6303-42b3-9c9e-338d466b4877/data_level0.bin       |  Bin [31m167600[m -> [32m1778236[m bytes
+ data/vector_store/0bf1a58e-6303-42b3-9c9e-338d466b4877/header.bin            |  Bin [31m100[m -> [32m100[m bytes
+ data/vector_store/0bf1a58e-6303-42b3-9c9e-338d466b4877/index_metadata.pickle |  Bin [31m0[m -> [32m54354[m bytes
+ data/vector_store/0bf1a58e-6303-42b3-9c9e-338d466b4877/length.bin            |  Bin [31m400[m -> [32m4244[m bytes
+ data/vector_store/0bf1a58e-6303-42b3-9c9e-338d466b4877/link_lists.bin        |  Bin [31m0[m -> [32m9208[m bytes
+ data/vector_store/chroma.sqlite3                                             |  Bin [31m593920[m -> [32m16859136[m bytes
+ long-doc.txt                                                                 |   87 [32m+[m
+ notepad/pdf_loader.ipynb                                                     | 1201 [32m++++++++++[m[31m----[m
+ test_embedding.py                                                            |   17 [31m-[m
+ test_hf_connection.py                                                        |   26 [31m-[m
+ test_model_online.py                                                         |   25 [31m-[m
+ typesence.ipynb                                                              |  571 [32m+++++++[m
+ 13 files changed, 11527 insertions(+), 379 deletions(-)

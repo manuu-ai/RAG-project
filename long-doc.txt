@@ -1,0 +1,87 @@
+Publish
+TODO.md
+
+
+
+Northstar implementation outcomes
+Responsive editorial landing page
+Present the message “Thoughtful technology. Meaningful partnerships.” as the primary landing-page idea.
+Include responsive navigation with section links and clear calls to action.
+Provide a deployable website structure with a coherent home route and route metadata.
+Persistence-inspired testimonial story cards
+Use alternating image-and-copy card layouts inspired by the supplied third reference image.
+Use soft pastel panels, rounded frames, and portrait-led compositions.
+Remove black masks and keep every quote, label, attribution, and heading fully visible with high contrast.
+Add readable responsive sizing for desktop, tablet, and mobile.
+Builder’s Operating System
+Present practical principles for senior teams and forward-looking technology work.
+Include a useful “signals” or trend lens that makes the site future-facing rather than only decorative.
+Make the section scannable, interactive, and connected to the primary CTA.
+Motion and polish
+Add subtle scroll-reveal and hover motion that preserves readability.
+Keep interactions keyboard-accessible and avoid motion that distracts from content.
+Add responsive spacing, focus states, and a reduced-motion fallback.
+Runtime and delivery
+Register language diagnostics for the project files.
+Serve a synchronized /manus-routes.json route manifest.
+Configure a managed development command on port 3000 and verify HTTP readiness.
+Save the completed implementation to the canonical Git remote as a checkpoint.
+
+
+Cheating online assignment
+
+
+moss
+same bug
+AI cheating --> 1. solution tell ai to change the structure. like if curr using loop tell to use recursion.
+		2. and change the variable
+		
+		
+
+Hi, this is Manoj!
+
+First of all, I hope you don't mind me messaging you out of the blue. I know it's been a long time, but there's something I've wanted to tell you.
+
+It's been quite a while since we last met or spoke. I know you've left the company, and honestly, I never expected that we wouldn't get another chance to meet.
+
+I still remember the day I approached you and started a conversation. To be honest, I'm usually not someone who initiates conversations with strangers, especially when it comes to maintaining eye contact and speaking confidently. Even now, I sometimes wonder how I managed to gather the courage to approach you that day! 😄
+
+At that time, I was struggling with my English communication and confidence. You suggested a few things that could help me improve. I've tried implementing some of your suggestions, and although they're not easy, I'm making an effort. I genuinely appreciate the advice you gave me. I understand that improving these skills takes time, patience and consistent practice.
+
+There's something else I wanted to explain. After our first conversation, I think I approached you a couple more times because I genuinely wanted to interact with you and learn from you. However, my reporting manager noticed that I was interacting with you and said something to me about it.
+
+Since I was still relatively new to the company, I wasn't sure how to handle that situation. I didn't want to get into any unnecessary trouble, so I decided to maintain some distance and gradually stopped approaching you.
+
+Honestly, I wanted to speak with you more and had quite a few questions in my mind, but I kept them to myself. I continued doing that for a long time, and then, before I knew it, you had left the company. I never expected that, and I felt I had missed an opportunity to connect with you again.
+
+One thing I genuinely appreciated about our conversation was how calmly and patiently you responded to me, even though we barely knew each other. You never made me feel uncomfortable for asking questions. That left a really good impression on me.
+
+You seemed like a genuinely cool, calm and approachable person, and that's something I remember.
+
+By the way, I also saw the fish picture you created on Instagram! It looked so realistic that I initially thought it was a printed photograph. I was genuinely surprised when I realised it was your creation. It looked amazing! If you still have it, could you share the picture with me?
+
+And one more thing, you're a really good driver! I genuinely admire your patience. Driving a four-wheeler in Bangalore traffic itself is a big challenge. Most people would probably get frustrated or lose their patience in that traffic, but you seem to handle it so calmly. I honestly don't know how you manage to drive regularly in this crazy traffic! 😄
+
+Now, coming to the main reason I'm messaging you.
+
+I wanted to ask you something, and I hope it doesn't sound strange. Would you be comfortable being my mentor?
+
+I'm asking because I genuinely want to improve myself, especially my communication skills, confidence and the way I express my thoughts.
+
+Looking back at my four years of engineering, I feel I missed several opportunities because of my lack of confidence and maturity at that time. I had opportunities to learn, explore and take risks, but I didn't make the most of them.
+
+At that time, I didn't really understand the importance of stepping outside my comfort zone. I thought there would always be another opportunity. But now I realise that sometimes we need to take initiative instead of waiting for the right moment.
+
+I strongly believe that the people we connect with and learn from have a significant influence on our growth. Being around people with different experiences, knowledge and perspectives helps us see things differently and pushes us to become better.
+
+I feel you're someone I could genuinely learn from. Your communication, confidence, knowledge and the way you interact with people are qualities I admire.
+
+I'm not expecting you to spend a lot of time teaching me or taking responsibility for my growth. Even occasional guidance, honest feedback on my mistakes, or a few suggestions whenever you have time would mean a lot to me.
+
+I know this message is a little unexpected, especially after such a long time, and I completely understand if you're busy or uncomfortable with the idea. There's absolutely no pressure.
+
+I just felt that instead of keeping these thoughts to myself and regretting not reaching out, I should take the initiative and ask.
+
+Also, I got your number from the company's internal app. I hope you don't mind me reaching out here.
+
+Thank you for taking the time to read such a long message! 😊
